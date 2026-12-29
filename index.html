@@ -7,57 +7,71 @@
     <meta name="description" content="Milestone Project">
     <meta name="author" content="Sonoiki Farouk">
     <link rel="stylesheet" href="style/style.css">
-    <link rel="icon" type="image/png" href="">
+    <link rel="icon" type="image/png" href="images/images.webp">
     <title>Milestone project</title>
 </head>
 
 <body>
-    <header>
-        <img>
+    <header class="site-header">
+        <nav class="main-nav">
+            <a href="index.html">
+                <img src="images/Ricsa Co..svg" alt="Solar System Project Logo" width="120" height="40">
+            </a>
+        </nav>
     </header>
     <hr>
-    <main>
-        <section>
+    <main class="main-content">
+        <section class="hero-section">
             <h1>Explore Our Solar System Through Data</h1>
             <p>Understand the planets not just by name, but by measurable facts. From size and mass to gravity and
-                density, this page breaksdown the solar system in a clear, data-driven way.</p>
-            <a href="" target="_blank">Explore the data</a>
-            <a href="" target="_blank">Contact us</a>
+                density, this page breaks down the solar system in a clear, data-driven way.</p>
+            <a href="#planetary-data">Explore the data</a>
+            <a href="#contact-form">Contact us</a>
         </section>
         <hr>
-        <section>
+        <section class="video-section">
             <h2>How Planetary Data Helps Us Understand Space</h2>
-            <p>Planetary science goes beyond images. Comparing <b>mass, diameter, gravity,</b> and <b>density</b>, we
-                gain insight into how planets form, behave, and interact within the solar system.</p>
-            <iframe></iframe>
+            <p>Planetary science goes beyond images. Comparing <b>mass, diameter, gravity,</b> and
+                <b>density</b>, we gain insight into how planets form, behave, and interact within the solar
+                system.
+            </p>
+            <video width="640" height="360" autoplay muted loop>
+                <source src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
         </section>
         <hr>
-        <section>
+        <section class="image-section">
             <h2>Visualizing the Differences Between Planets</h2>
             <p>Each planet in our solar system has unique physical characteristics. Visual comparisons help highlight
                 how vastly different terrestrial planets are from gas giants and ice giants.</p>
-            <img>
+            <figure class="planet-figure">
+                <img src="images/solar-system-illustration-16x9-1.jpg"
+                    alt="Illustration comparing the sizes of planets in our solar system" width="640" height="360">
+                <figcaption>Relative sizes and positions of the terrestrial, Jovian, and dwarf planets in our solar
+                    system.</figcaption>
+            </figure>
         </section>
         <hr>
-        <section>
+        <section id="planetary-data" class="table-section">
             <h2>Planetary Facts at a Glance</h2>
             <p>Below is a comparative table of major planets in our solar system. The data highlights key physical
                 properties used by astronomers and researchers worldwide.</p>
             <table border="1" cellspacing="0" cellpadding="15">
-                <caption>Data about the planets of our solar system (Planetary facts taken from Nasa)</caption>
+                <caption>Data about the planets of our solar system (Planetary facts taken from NASA)</caption>
                 <thead>
                     <tr>
-                        <th colspan="2"></th>
-                        <th>Name</th>
-                        <th>Mass (10.24kg)</th>
-                        <th>Diameter (km)</th>
-                        <th>Density (kg/m3)</th>
-                        <th>Gravity (m/s2)</th>
+                        <th colspan="2" scope="colgroup"></th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Mass (10.24kg)</th>
+                        <th scope="col">Diameter (km)</th>
+                        <th scope="col">Density (kg/m<sup>3</sup>)</th>
+                        <th scope="col">Gravity (m/s<sup>2</sup>)</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <th rowspan="4" colspan="2">Terrstial Planets</th>
+                        <th rowspan="4" colspan="2" scope="rowgroup">Terrestrial Planets</th>
                         <td>Mercury</td>
                         <td>0.330</td>
                         <td>4,878</td>
@@ -86,8 +100,8 @@
                         <td>3.7</td>
                     </tr>
                     <tr>
-                        <th rowspan="4">Jovian Planets</th>
-                        <th rowspan="2">Gas Giants</th>
+                        <th rowspan="4" scope="rowgroup">Jovian Planets</th>
+                        <th rowspan="2" scope="rowgroup">Gas Giants</th>
                         <td>Jupiter</td>
                         <td>0.330</td>
                         <td>4,878</td>
@@ -102,7 +116,7 @@
                         <td>3.7</td>
                     </tr>
                     <tr>
-                        <th rowspan="2">Ice Giants</th>
+                        <th rowspan="2" scope="rowgroup">Ice Giants</th>
                         <td>Uranus</td>
                         <td>0.330</td>
                         <td>4,878</td>
@@ -117,7 +131,7 @@
                         <td>3.7</td>
                     </tr>
                     <tr>
-                        <th colspan="2">Dwarf Planets</th>
+                        <th colspan="2" scope="row">Dwarf Planets</th>
                         <td>Pluto</td>
                         <td>0.330</td>
                         <td>4,878</td>
@@ -128,90 +142,93 @@
             </table>
         </section>
         <hr>
-        <section>
-            <h2>Have Questions About Planetary Science&quest;</h2>
+        <section id="contact-form" class="form-section">
+            <h2>Have Questions About Planetary Science?</h2>
             <p>
                 Interested in learning more about space, astronomy, or how planetary data is collected and
-                analyzed&quest;
-                Reach out and we&apos;ll get back to you.
+                analyzed?
+                Reach out and we'll get back to you.
             </p>
-            <form action="#" method="post">
-                <div>
-                    <label for="fullname">Full Name&ast;</label><br>
-                    <input type="text" id="fullname" name="fullname" placeholder="Full name" required>
+            <form action="mailto:sonoiki21fa@gmail.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="fullname">Full Name*</label>
+                    <input type="text" id="fullname" name="fullname" minlength="10" maxlength="20"
+                        placeholder="Full name" required>
                 </div>
-                <div>
-                    <label for="email">Email&ast;</label><br>
+                <div class="form-group">
+                    <label for="email">Email*</label>
                     <input type="email" id="email" name="email" placeholder="example@example.com" required>
                 </div>
-                <div>
-                    <label for="city">City&ast;</label>
-                    <select id="city" name="city">
+                <div class="form-group">
+                    <label for="city">City*</label>
+                    <select id="city" name="city" required>
                         <option value="">Choose city</option>
-                        <option value="abeokuta">Abeokuta</option>
-                        <option value="abuja">Abuja</option>
-                        <option value="benin">Benin</option>
-                        <option value="enugu">Enugu</option>
-                        <option value="ibadan">Ibadan</option>
-                        <option value="ilorin">Ilorin</option>
-                        <option value="kaduna">Kaduna</option>
-                        <option value="kano">Kano</option>
-                        <option value="lagos">Lagos</option>
+                        <option value="ajah">Ajah</option>
+                        <option value="ikeja">Ikeja</option>
+                        <option value="ikoyi">Ikoyi</option>
+                        <option value="kosofe">Kosofe</option>
+                        <option value="lekki">Lekki</option>
+                        <option value="magodo">Magodo</option>
+                        <option value="maryland">Maryland</option>
+                        <option value="surulere">Surulere</option>
+                        <option value="victoria_island">Victoria Island</option>
+                        <option value="yaba">Yaba</option>
                     </select>
                 </div>
-                <div>
-                    <label for="phone_number">Phone number&ast;</label><br>
-                    <input type="tel" id="phone_number" name="phone_number"
+                <div class="form-group">
+                    <label for="phone_number">Phone number*</label>
+                    <input type="tel" id="phone_number" name="phone_number" maxlength="11"
                         placeholder="Please enter a valid phone number." required>
                 </div>
-                <div>
-                    <label for="message">Message&ast;</label><br>
+                <div class="form-group">
+                    <label for="message">Message*</label>
                     <textarea id="message" name="message" rows="5" cols="40" maxlength="100"
                         placeholder="Enter your message" required></textarea>
                     <p id="count">100 characters</p>
                 </div>
-                <div>
-                    <label for="contact">How should we contact you&ast;</label><br>
-                    <input type="radio" id="phone" name="contact" value="phone" required>
-                    <label for="phone">Phone</label>
-                    <input type="radio" id="email" name="contact" value="email" required>
-                    <label for="email">Email</label>
-                    <input type="radio" id="both" name="contact" value="both" required>
-                    <label for="both">Both</label>
-                </div>
-                <div>
-                    <label for="whereabout">How did you hear about us&ast;</label><br>
+                <fieldset class="form-group">
+                    <legend>How should we contact you?*</legend>
+                    <input type="radio" id="contact_phone" name="contact" value="phone" required>
+                    <label for="contact_phone">Phone</label>
+                    <input type="radio" id="contact_email" name="contact" value="email" required>
+                    <label for="contact_email">Email</label>
+                    <input type="radio" id="contact_both" name="contact" value="both" required>
+                    <label for="contact_both">Both</label>
+                </fieldset>
+                <fieldset class="form-group">
+                    <legend>How did you hear about us?*</legend>
                     <input type="checkbox" id="friend" name="whereabout" value="friend">
                     <label for="friend">Friend</label>
                     <input type="checkbox" id="ts_academy" name="whereabout" value="ts_academy">
                     <label for="ts_academy">TS Academy</label>
                     <input type="checkbox" id="others" name="whereabout" value="others">
                     <label for="others">Others</label>
-                </div>
+                </fieldset>
                 <button type="submit">Submit</button>
-
             </form>
+        </section>
+        <hr>
+        <section class="about-section">
+            <h2>About</h2>
+            <ul>
+                <li>Planetary Facts</li>
+                <li>Gallery</li>
+                <li>World Records</li>
+                <li>Guides</li>
+            </ul>
         </section>
     </main>
     <hr>
-    <aside>
-        <h2>About</h2>
-        <ul>
-            <li>Planetary Facts</li>
-            <li>Gallery</li>
-            <li>World Records</li>
-            <li>Guides</li>
-        </ul>
-    </aside>
-    <hr>
-    <footer>
-        <div>
+    <footer class="site-footer">
+        <div class="footer-info">
             <p>&copy;2026 Farouk Sonoiki.</p>
             <p>Design by Farouk</p>
             <p>All rights reserved</p>
         </div>
-        <a href="">Privacy & Policy</a>
-        <a href="">Terms & Condition</a>
+        <div class="footer-legal">
+            <a href="#">Privacy &amp; Policy</a>
+            <a href="#">Terms &amp; Conditions</a>
+        </div>
     </footer>
 </body>
 
